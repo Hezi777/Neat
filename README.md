@@ -5,6 +5,12 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Swift_6-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift 6">
+  <img src="https://img.shields.io/badge/SwiftUI-0A84FF?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI">
+  <img src="https://img.shields.io/badge/macOS_26+-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 26+">
+</p>
+
+<p align="center">
   <a href="#getting-started">Getting started</a> ·
   <a href="DESIGN_SPEC.md">Design spec</a> ·
   <a href="PLAN.md">Roadmap</a>
@@ -101,6 +107,17 @@ NeatUI → NeatPipeline → NeatAdapters → NeatCore
 ```
 
 Neat deliberately doesn't organize, tag or search. It writes plain folders and stops, and any other tool can take it from there.
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| App | Swift 6, SwiftUI |
+| Media | yt-dlp, ffmpeg |
+| Transcription | WhisperKit (`large-v3` turbo), on-device |
+| On-screen text | Apple Vision, with an optional Anthropic fallback |
+| Extraction | Groq (optional) |
+| Build | XcodeGen, Swift Package Manager |
 
 ## Status
 
